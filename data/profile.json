@@ -79,7 +79,11 @@
         "Tavily",
         "PyTorch",
         "Janus Pro",
-        "BAAI/bge-large-en-v1.5"
+        "BAAI/bge-large-en-v1.5",
+        "LLM-as-judge evaluation",
+        "Grounded generation",
+        "llama.cpp",
+        "On-device inference"
       ]
     },
     {
@@ -91,7 +95,8 @@
         "Azure AI Search",
         "PostgreSQL",
         "SQLite",
-        "MongoDB"
+        "MongoDB",
+        "Elasticsearch"
       ]
     },
     {
@@ -251,14 +256,14 @@
   "experience": [
     {
       "company": "Cognizant",
-      "period": "Sep 2022 \u2014 Present",
+      "period": "Sep 2022 — Present",
       "location": "Plano, Texas",
-      "role": "AI Engineer \u00b7 CCM Architect \u00b7 Solution Consultant",
+      "role": "AI Engineer · CCM Architect · Solution Consultant",
       "description": "Delivering enterprise AI and customer communications platforms across banking, insurance, and healthcare.",
       "engagements": [
         {
           "title": "Governed agentic chat platform",
-          "period": "May 2026 \u2014 Present",
+          "period": "May 2026 — Present",
           "description": "Architecture and platform support for a leading US bank. Integrating Azure AI Search and Document Intelligence, improving response accuracy, and validating agent workflows on AKS.",
           "tags": [
             "LangGraph",
@@ -268,8 +273,20 @@
           ]
         },
         {
-          "title": "National Life Group \u00b7 CCM modernization",
-          "period": "Jul 2025 \u2014 Apr 2026",
+          "title": "AI-powered risk and policy identification",
+          "period": "US bank · Cognizant",
+          "description": "Asynchronous GenAI service that evaluates change requests against a catalogue of 74 enterprise policies. It retrieves policy sections, verifies each decision against source-text quotes, scores confidence with an independent LLM judge, and returns results grouped by Risk Program and Third-Party Risk tier, with webhook callbacks and audit logging.",
+          "tags": [
+            "Azure OpenAI GPT-5.1",
+            "ChromaDB",
+            "FastAPI",
+            "LLM-as-judge",
+            "Elasticsearch"
+          ]
+        },
+        {
+          "title": "National Life Group · CCM modernization",
+          "period": "Jul 2025 — Apr 2026",
           "description": "Led the migration of legacy document platforms to SmartCOMM and modernized an application with Angular, Spring Boot, and Azure integrations for document delivery and archival.",
           "tags": [
             "SmartCOMM",
@@ -279,8 +296,8 @@
           ]
         },
         {
-          "title": "EmblemHealth \u00b7 Communications transformation",
-          "period": "Feb 2024 \u2014 Jun 2025",
+          "title": "EmblemHealth · Communications transformation",
+          "period": "Feb 2024 — Jun 2025",
           "description": "Technical leadership for personalized member communications on Quadient Inspire, covering solution design, integration, migration, testing, and production delivery.",
           "tags": [
             "Quadient Inspire",
@@ -290,7 +307,7 @@
         },
         {
           "title": "Insurance document generation optimization",
-          "period": "Aug 2022 \u2014 Jan 2024",
+          "period": "Aug 2022 — Jan 2024",
           "description": "Solution consulting across Guidewire and SmartCOMM. Led a rebranding delivery spanning more than 2,000 forms in three months.",
           "tags": [
             "Guidewire",
@@ -302,7 +319,7 @@
     },
     {
       "company": "Cognizant",
-      "period": "May 2020 \u2014 Aug 2022",
+      "period": "May 2020 — Aug 2022",
       "location": "India",
       "role": "Tech Lead / Lead Developer",
       "description": "Led SmartCOMM template migration and long-term care correspondence work, including data models, assembly rules, shared content, testing, and deployment support.",
@@ -310,7 +327,7 @@
     },
     {
       "company": "Capgemini",
-      "period": "Feb 2019 \u2014 Apr 2020",
+      "period": "Feb 2019 — Apr 2020",
       "location": "India",
       "role": "Lead Developer",
       "description": "Built Guidewire components and SmartCOMM / Thunderhead templates for auto and homeowners insurance, from requirements and configuration through QA and deployment.",
@@ -318,7 +335,7 @@
     },
     {
       "company": "HTC Global Services",
-      "period": "Mar 2013 \u2014 Jan 2019",
+      "period": "Mar 2013 — Jan 2019",
       "location": "India",
       "role": "Developer",
       "description": "Developed Thunderhead forms and correspondence systems, including data models, complex layouts, reusable content, multi-channel output, and integration / UAT support.",
@@ -326,6 +343,18 @@
     }
   ],
   "solutions": [
+    {
+      "title": "AI-Powered Risk & Policy Identification",
+      "description": "An async FastAPI service that matches bank change requests to enterprise policies with multi-vector retrieval, quote-grounding checks and an independent LLM-judge confidence score, then groups results by Risk Program and TPRM tier.",
+      "tags": [
+        "Azure OpenAI",
+        "ChromaDB",
+        "FastAPI",
+        "OCR",
+        "Docker"
+      ],
+      "category": "RAG & search"
+    },
     {
       "title": "SmartCOMM MCP Deployment Assistant",
       "description": "A natural-language assistant for exporting and importing CMS content across environments, with streamed responses and tool execution tracing.",
@@ -406,6 +435,51 @@
       "category": "Enterprise"
     }
   ],
-  "education": "Bachelor of Engineering in Electronics & Communication Engineering \u00b7 Annai Therasa College of Engineering, Villupuram, Tamil Nadu",
-  "updated": "2026-09-30"
+  "education": "Bachelor of Engineering in Electronics & Communication Engineering · Annai Therasa College of Engineering, Villupuram, Tamil Nadu",
+  "updated": "2026-12-10",
+  "products": [
+    {
+      "title": "Local Studio",
+      "platform": "Product · macOS",
+      "description": "A private AI studio that runs on your Mac. Chat with an agent that searches the web and your own files, code with an editor and terminal beside it, talk hands-free, generate images, and run open MLX and GGUF models on Apple Silicon. Conversations and documents never leave the machine. Signed and notarized for download.",
+      "tags": [
+        "MLX",
+        "GGUF",
+        "Local agents",
+        "Apple Silicon",
+        "Voice",
+        "Image generation"
+      ],
+      "links": [
+        {
+          "label": "Download for Mac",
+          "url": "https://github.com/vinoth12940/local-studio-releases/releases/latest"
+        },
+        {
+          "label": "Product site",
+          "url": "https://vinoth12940.github.io/local-studio-releases/"
+        }
+      ],
+      "status": "Available now"
+    },
+    {
+      "title": "Edge Mind Ai",
+      "platform": "Product · iOS & iPadOS",
+      "description": "A privacy-first AI assistant that runs entirely on iPhone and iPad. Over 40 open models run locally through llama.cpp, Apple MLX, LiteRT-LM and Apple Foundation Models, with vision chat, voice dictation, document Q&A with citations, Face ID protection and no telemetry or required account.",
+      "tags": [
+        "SwiftUI",
+        "llama.cpp",
+        "MLX",
+        "LiteRT-LM",
+        "On-device AI"
+      ],
+      "links": [
+        {
+          "label": "View on the App Store",
+          "url": "https://apps.apple.com/app/id6785374618"
+        }
+      ],
+      "status": "Live on the App Store"
+    }
+  ]
 }
