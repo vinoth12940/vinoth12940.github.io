@@ -53,7 +53,7 @@ for i,e in enumerate(p['experience']):
     experience+=f'''<article class="experience-row"><div class="experience-date"><span>{text(e['period'])}</span><span class="muted">{text(e['location'])}</span></div><div class="experience-body"><h3>{text(e['company'])}</h3><p class="role">{text(e['role'])}</p><p>{text(e['description'])}</p>{f'<details class="engagements"><summary>Explore client engagements <span aria-hidden="true">+</span></summary>{engagements}</details>' if engagements else ''}</div></article>'''
 
 products=''.join(f'''<article class="product-card"><div class="card-top"><span class="eyebrow">{text(x['platform'])}</span><span class="product-status">{text(x['status'])}</span></div><h3>{text(x['title'])}</h3><p>{text(x['description'])}</p>{tags(x['tags'])}<div class="card-foot">{''.join(external(l['url'],l['label']) for l in x['links'])}</div></article>''' for x in p.get('products',[]))
-products_block=f'<div class="products"><div class="products-head"><span class="eyebrow">PRODUCTS I\u2019M BUILDING</span><p>Two on-device AI apps, built end to end: Local Studio for the Mac and Edge Mind Ai for iPhone and iPad.</p></div><div class="product-grid">{products}</div></div>' if products else ''
+products_block=f'<div class="products"><div class="products-head"><span class="eyebrow">PRODUCTS I\u2019M BUILDING</span><p>Two on-device AI apps, built end to end: Intellistead AI for the Mac and Edge Mind Ai for iPhone and iPad.</p></div><div class="product-grid">{products}</div></div>' if products else ''
 skills=''.join(f'''<article class="skill-group"><h3><span class="index">{i+1:02d}</span>{text(s['category'])}</h3>{tags(s['items'])}</article>''' for i,s in enumerate(p['skills']))
 
 certs=''
