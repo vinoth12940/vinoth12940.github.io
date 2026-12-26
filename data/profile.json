@@ -439,9 +439,9 @@
   "updated": "2026-12-10",
   "products": [
     {
-      "title": "Local Studio",
+      "title": "Intellistead AI",
       "platform": "Product · macOS",
-      "description": "A private AI studio that runs on your Mac. Chat with an agent that searches the web and your own files, code with an editor and terminal beside it, talk hands-free, generate images, and run open MLX and GGUF models on Apple Silicon. Conversations and documents never leave the machine. Signed and notarized for download.",
+      "description": "A free native Mac app for running local AI models and a team of local agents on Apple Silicon. Sage coordinates research, mail, calendar, slides, and code, and conversations and documents stay on the machine. Signed and notarized for download.",
       "tags": [
         "MLX",
         "GGUF",
@@ -453,11 +453,11 @@
       "links": [
         {
           "label": "Download for Mac",
-          "url": "https://github.com/vinoth12940/local-studio-releases/releases/latest"
+          "url": "https://github.com/vinoth12940/intellistead-releases"
         },
         {
           "label": "Product site",
-          "url": "https://vinoth12940.github.io/local-studio-releases/"
+          "url": "https://vinoth12940.github.io/intellistead-releases/"
         }
       ],
       "status": "Available now"
