@@ -3,7 +3,7 @@
   "profile_url": "https://github.com/vinoth12940",
   "verified_on": "2026-09-30",
   "source": "https://api.github.com/users/vinoth12940/repos?per_page=100&type=owner&sort=updated",
-  "public_repository_count": 44,
+  "public_repository_count": 43,
   "non_fork_repository_count": 41,
   "fork_repository_count": 2,
   "languages": [
@@ -1206,21 +1206,6 @@
       "homepage": null
     },
     {
-      "name": "PACE_Cricket_Academy",
-      "url": "https://github.com/vinoth12940/PACE_Cricket_Academy",
-      "description": null,
-      "summary": null,
-      "language": null,
-      "topics": [],
-      "fork": false,
-      "archived": false,
-      "stars": 0,
-      "updated_at": "2024-07-25T20:17:05Z",
-      "pushed_at": "2024-07-25T20:17:05Z",
-      "default_branch": "main",
-      "homepage": null
-    },
-    {
       "name": "phidata",
       "url": "https://github.com/vinoth12940/phidata",
       "description": "Build AI Assistants with memory, knowledge and tools.",
@@ -1499,5 +1484,5 @@
     "Langchain_Cohere_Sql_Agent has an AWS Bedrock + Claude README. Curated description follows current README despite repository name.",
     "README claims and documented features are project documentation, not independently benchmarked performance or security evidence."
   ],
-  "public_repo_count": 44
+  "public_repo_count": 43
 }
