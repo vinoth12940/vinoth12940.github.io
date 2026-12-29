@@ -52,8 +52,14 @@ for i,e in enumerate(p['experience']):
     engagements=''.join(f'''<div class="engagement"><div class="engagement-top"><h4>{text(a['title'])}</h4><span>{text(a['period'])}</span></div><p>{text(a['description'])}</p>{tags(a['tags'])}</div>''' for a in e['engagements'])
     experience+=f'''<article class="experience-row"><div class="experience-date"><span>{text(e['period'])}</span><span class="muted">{text(e['location'])}</span></div><div class="experience-body"><h3>{text(e['company'])}</h3><p class="role">{text(e['role'])}</p><p>{text(e['description'])}</p>{f'<details class="engagements"><summary>Explore client engagements <span aria-hidden="true">+</span></summary>{engagements}</details>' if engagements else ''}</div></article>'''
 
-products=''.join(f'''<article class="product-card"><div class="card-top"><span class="eyebrow">{text(x['platform'])}</span><span class="product-status">{text(x['status'])}</span></div><h3>{text(x['title'])}</h3><p>{text(x['description'])}</p>{tags(x['tags'])}<div class="card-foot">{''.join(external(l['url'],l['label']) for l in x['links'])}</div></article>''' for x in p.get('products',[]))
-products_block=f'<div class="products"><div class="products-head"><span class="eyebrow">PRODUCTS I\u2019M BUILDING</span><p>Two on-device AI apps, built end to end: Intellistead AI for the Mac and Edge Mind Ai for iPhone and iPad.</p></div><div class="product-grid">{products}</div></div>' if products else ''
+def product_heading(x):
+    title=text(x['title'])
+    image=x.get('image')
+    if not image: return f'<h3>{title}</h3>'
+    alt=text(x.get('image_alt', x['title']+' app icon'))
+    return f'<div class="product-title"><img class="product-icon" src="{text(image)}" alt="{alt}" width="48" height="48" decoding="async"><h3>{title}</h3></div>'
+products=''.join(f'''<article class="product-card"><div class="card-top"><span class="eyebrow">{text(x['platform'])}</span><span class="product-status">{text(x['status'])}</span></div>{product_heading(x)}<p>{text(x['description'])}</p>{tags(x['tags'])}<div class="card-foot">{''.join(external(l['url'],l['label']) for l in x['links'])}</div></article>''' for x in p.get('products',[]))
+products_block=f'<div class="products"><div class="products-head"><span class="eyebrow">PRODUCTS I\u2019M BUILDING</span><p>Three on-device AI apps, built end to end: Intellistead AI for the Mac, Edge Mind Ai for iPhone and iPad, and Udarpairchi for iPhone and iPad.</p></div><div class="product-grid">{products}</div></div>' if products else ''
 skills=''.join(f'''<article class="skill-group"><h3><span class="index">{i+1:02d}</span>{text(s['category'])}</h3>{tags(s['items'])}</article>''' for i,s in enumerate(p['skills']))
 
 certs=''
