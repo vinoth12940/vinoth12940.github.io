@@ -480,6 +480,31 @@
         }
       ],
       "status": "Live on the App Store"
+    },
+    {
+      "title": "Udarpairchi",
+      "platform": "Product · iOS & iPadOS",
+      "description": "A free training, nutrition, and health app for iPhone and iPad. Five-day gym and home plans include 90 animated moves. The food log looks up 13,679 USDA FoodData Central foods and calculates calories from those records. On-device chat can use Apple Intelligence, the built-in Smart Engine, or an optional LFM3-VL-2B download of about 1.25 GB. Workouts, meals, and chat stay on the device.",
+      "tags": [
+        "USDA FoodData",
+        "Apple Intelligence",
+        "LFM3-VL-2B",
+        "Smart Engine",
+        "On-device AI"
+      ],
+      "links": [
+        {
+          "label": "View on the App Store",
+          "url": "https://apps.apple.com/app/id6815732289"
+        },
+        {
+          "label": "Product site",
+          "url": "https://vinoth12940.github.io/udarpairchi-site/"
+        }
+      ],
+      "status": "Live on the App Store",
+      "image": "assets/products/udarpairchi.png",
+      "image_alt": "Udarpairchi app icon"
     }
   ]
 }
